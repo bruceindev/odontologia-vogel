@@ -28,6 +28,7 @@ export default function Team() {
                 <div className="relative group">
                   <ImagePlaceholder 
                     label={doctor.imageLabel} 
+                    src={doctor.image}
                     aspect="aspect-square" 
                     className="shadow-sm group-hover:shadow transition duration-300"
                   />

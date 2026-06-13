@@ -20,6 +20,7 @@ export default function About() {
               <div className="relative">
                 <ImagePlaceholder 
                   label="Foto: consultório / equipamento odontológico" 
+                  src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=1200"
                   aspect="aspect-[4/3]" 
                   className="shadow-sm group-hover:shadow-md transition-all duration-300 transform group-hover:scale-[1.01]" 
                 />

@@ -2,10 +2,22 @@ import { ImagePlaceholder } from '@/components/ui/image-placeholder'
 
 export default function Gallery() {
   const images = [
-    { label: 'Foto: sala de espera' },
-    { label: 'Foto: consultório 1' },
-    { label: 'Foto: consultório 2' },
-    { label: 'Foto: equipamentos / raio-x digital' },
+    { 
+      label: 'Foto: sala de espera',
+      src: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800'
+    },
+    { 
+      label: 'Foto: consultório 1',
+      src: 'https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&q=80&w=800'
+    },
+    { 
+      label: 'Foto: consultório 2',
+      src: 'https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&q=80&w=800'
+    },
+    { 
+      label: 'Foto: equipamentos / raio-x digital',
+      src: 'https://images.unsplash.com/photo-1579684389782-64d84b5e905d?auto=format&fit=crop&q=80&w=800'
+    },
   ]
 
   return (
@@ -30,6 +42,7 @@ export default function Gallery() {
               <div className="relative">
                 <ImagePlaceholder 
                   label={img.label} 
+                  src={img.src}
                   aspect="aspect-square" 
                   className="shadow-sm group-hover:shadow transition duration-300 transform group-hover:scale-[1.01]"
                 />

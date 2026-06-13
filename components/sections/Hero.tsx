@@ -74,6 +74,7 @@ export default function Hero() {
               <div className="relative">
                 <ImagePlaceholder 
                   label="Foto: fachada ou recepção da clínica" 
+                  src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=1200"
                   aspect="aspect-[4/5]" 
                   className="shadow-md group-hover:shadow-lg transition-all duration-300 transform group-hover:scale-[1.01]" 
                 />

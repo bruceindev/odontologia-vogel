@@ -85,24 +85,15 @@ export default function Location() {
             <div className="relative group">
               <div className="absolute -inset-1 rounded-3xl bg-gradient-to-r from-vogel-primary to-vogel-accent opacity-10 blur-xl group-hover:opacity-20 transition duration-500"></div>
               <div className="relative">
-                {/* 
-                  PRODUÇÃO: Substituir o ImagePlaceholder abaixo por um iframe do Google Maps Embed.
-                  Exemplo:
-                  <iframe 
-                    src="https://www.google.com/maps/embed?pb=..." 
-                    width="100%" 
-                    height="450" 
-                    style={{ border: 0 }} 
-                    allowFullScreen="" 
-                    loading="lazy" 
-                    referrerPolicy="no-referrer-when-downgrade"
-                    className="rounded-2xl shadow-sm border border-vogel-border aspect-square"
-                  />
-                */}
-                <ImagePlaceholder 
-                  label="Mapa: Google Maps embed (Av. Ipiranga, 919)" 
-                  aspect="aspect-square" 
-                  className="shadow-sm group-hover:shadow-md transition-all duration-300 transform group-hover:scale-[1.01]" 
+                <iframe 
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.4429988185567!2d-46.6416629!3d-23.5435345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce58444a7ecf31%3A0xe54e604f3237ad!2sAv.%20Ipiranga%2C%20919%20-%20Rep%C3%BAblica%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2001039-000!5e0!3m2!1spt-BR!2sbr!4v1718291000000!5m2!1spt-BR!2sbr" 
+                  width="100%" 
+                  height="100%" 
+                  style={{ border: 0 }} 
+                  allowFullScreen
+                  loading="lazy" 
+                  referrerPolicy="no-referrer-when-downgrade"
+                  className="rounded-2xl shadow-sm border border-vogel-border aspect-square w-full transform group-hover:scale-[1.01] transition-all duration-300"
                 />
               </div>
             </div>

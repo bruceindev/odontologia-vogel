@@ -52,12 +52,14 @@ export const TEAM = [
     role: 'Cirurgião-Dentista',
     desc: 'Reconhecido pelos pacientes pela atenção, escuta e cuidado em cada etapa do tratamento.',
     imageLabel: 'Foto: Dr. Rafael Vogel',
+    image: '/Dr. Rafael Vogel.jpg',
   },
   {
     name: 'Dr. Gustavo Vogel',
     role: 'Cirurgião-Dentista',
     desc: 'Especializado em reabilitação estética e atendimento odontopediátrico, com foco em resultados naturais e duradouros.',
     imageLabel: 'Foto: Dr. Gustavo Vogel',
+    image: 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=800',
   },
 ]
 
